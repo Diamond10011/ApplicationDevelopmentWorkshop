@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\dotnet\\Workshop\\Workshop\\Task3\\Task3.csproj": {}
+    "D:\\dotnet\\Workshop\\Workshop\\task3\\Task3.csproj": {}
   },
   "projects": {
-    "d:\\dotnet\\Workshop\\Workshop\\Task3\\Task3.csproj": {
+    "D:\\dotnet\\Workshop\\Workshop\\task3\\Task3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\dotnet\\Workshop\\Workshop\\Task3\\Task3.csproj",
+        "projectUniqueName": "D:\\dotnet\\Workshop\\Workshop\\task3\\Task3.csproj",
         "projectName": "Task3",
-        "projectPath": "d:\\dotnet\\Workshop\\Workshop\\Task3\\Task3.csproj",
+        "projectPath": "D:\\dotnet\\Workshop\\Workshop\\task3\\Task3.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "d:\\dotnet\\Workshop\\Workshop\\Task3\\obj\\",
+        "outputPath": "D:\\dotnet\\Workshop\\Workshop\\task3\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",

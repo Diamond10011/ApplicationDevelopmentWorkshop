@@ -12,3 +12,4 @@ D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\refint\Workshop.dll
 D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.pdb
 D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.genruntimeconfig.cache
 D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\ref\Workshop.dll
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.sourcelink.json
