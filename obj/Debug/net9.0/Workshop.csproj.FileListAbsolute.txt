@@ -1,0 +1,14 @@
+D:\dotnet\Workshop\Workshop\bin\Debug\net9.0\Workshop.exe
+D:\dotnet\Workshop\Workshop\bin\Debug\net9.0\Workshop.deps.json
+D:\dotnet\Workshop\Workshop\bin\Debug\net9.0\Workshop.runtimeconfig.json
+D:\dotnet\Workshop\Workshop\bin\Debug\net9.0\Workshop.dll
+D:\dotnet\Workshop\Workshop\bin\Debug\net9.0\Workshop.pdb
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.GeneratedMSBuildEditorConfig.editorconfig
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.AssemblyInfoInputs.cache
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.AssemblyInfo.cs
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.csproj.CoreCompileInputs.cache
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.dll
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\refint\Workshop.dll
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.pdb
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\Workshop.genruntimeconfig.cache
+D:\dotnet\Workshop\Workshop\obj\Debug\net9.0\ref\Workshop.dll
